@@ -1,7 +1,7 @@
 # go-meteomatics
 
-[![PkgGoDev](https://pkg.go.dev/badge/twpayne/go-meteomatics)](https://pkg.go.dev/github.com/twpayne/go-meteomatics)
-[![Coverage Status](https://coveralls.io/repos/github/twpayne/go-meteomatics/badge.svg)](https://coveralls.io/github/twpayne/go-meteomatics)
+[![PkgGoDev](https://pkg.go.dev/badge/meteomatics/go-meteomatics)](https://pkg.go.dev/github.com/meteomatics/go-meteomatics)
+[![Coverage Status](https://coveralls.io/repos/github/meteomatics/go-meteomatics/badge.svg)](https://coveralls.io/github/meteomatics/go-meteomatics)
 
 Package `meteomatics` implements a client for the [Meteomatics
 API](https://www.meteomatics.com/en/api/overview/).

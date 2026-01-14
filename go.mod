@@ -1,4 +1,4 @@
-module github.com/twpayne/go-meteomatics
+module github.com/meteomatics/go-meteomatics
 
 go 1.24.2
 
