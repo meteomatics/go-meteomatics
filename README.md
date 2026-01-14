@@ -1,15 +1,17 @@
-# go-meteomatics
+[![PkgGoDev](https://pkg.go.dev/badge/meteomatics/go-meteomatics)](https://pkg.go.dev/github.com/meteomatics/go-meteomatics)
+[![Coverage Status](https://coveralls.io/repos/github/meteomatics/go-meteomatics/badge.svg)](https://coveralls.io/github/meteomatics/go-meteomatics)
 
-[![PkgGoDev](https://pkg.go.dev/badge/twpayne/go-meteomatics)](https://pkg.go.dev/github.com/twpayne/go-meteomatics)
-[![Coverage Status](https://coveralls.io/repos/github/twpayne/go-meteomatics/badge.svg)](https://coveralls.io/github/twpayne/go-meteomatics)
+[![logo](https://static.meteomatics.com/meteomatics-logo.png)](http://www.meteomatics.com "Meteomatics - Your Experts in Weather Data Processing")
 
-Package `meteomatics` implements a client for the [Meteomatics
-API](https://www.meteomatics.com/en/api/overview/).
+GO connector to the [Meteomatics Weather API](https://www.meteomatics.com/en/api/overview/ "Documentation Overview")
+===================================================================================
 
 ## Key features
 
 * Idomatic Go API.
 * Support for CSV, JSON, and PNG requests.
+* Support for GET and POST requests.
+* Support for Basic and Bearer auth.
 * Support for all location types.
 * Support for all parameters.
 * Support for all time types.

@@ -1,4 +1,5 @@
-//+build integration
+//go:build integration
+// +build integration
 
 package meteomatics_test
 
@@ -10,7 +11,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/twpayne/go-meteomatics"
+	"github.com/meteomatics/go-meteomatics"
 )
 
 func ExampleClient_RequestCSV() {
