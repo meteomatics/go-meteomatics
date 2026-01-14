@@ -1,5 +1,4 @@
 [![PkgGoDev](https://pkg.go.dev/badge/meteomatics/go-meteomatics)](https://pkg.go.dev/github.com/meteomatics/go-meteomatics)
-[![Coverage Status](https://coveralls.io/repos/github/meteomatics/go-meteomatics/badge.svg)](https://coveralls.io/github/meteomatics/go-meteomatics)
 
 [![logo](https://static.meteomatics.com/meteomatics-logo.png)](http://www.meteomatics.com "Meteomatics - Your Experts in Weather Data Processing")
 
