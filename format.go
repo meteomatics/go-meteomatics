@@ -26,6 +26,10 @@ var (
 		formatString: "csv",
 		contentType:  "text/csv",
 	}
+	FormatBIN = Format{
+		formatString: "bin",
+		contentType:  "application/octet-stream",
+	}
 	FormatHTML = Format{
 		formatString: "html",
 		contentType:  "text/html",
