@@ -15,7 +15,7 @@ func TestClientGetRequestError(t *testing.T) {
 		w.WriteHeader(http.StatusNotFound)
 	}))
 
-	_, err := NewClient(WithBaseURL(s.URL), WithTransportMethod(MethodPost)).Request(
+	_, err := NewClient(WithBaseURL(s.URL), WithTransportMethod(MethodGet)).Request(
 		context.Background(),
 		TimeNow,
 		Parameter{

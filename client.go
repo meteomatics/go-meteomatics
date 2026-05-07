@@ -38,7 +38,6 @@ type RequestOptions struct {
 	Source                string
 	TemporalInterpolation string
 	EnsembleSelect        string
-	ClusterSelect         string
 	Timeout               int
 	Route                 bool
 }
@@ -210,9 +209,6 @@ func (o *RequestOptions) Values() url.Values {
 	}
 	if o.EnsembleSelect != "" {
 		v.Set("ens_select", o.EnsembleSelect)
-	}
-	if o.ClusterSelect != "" {
-		v.Set("cluster_select", o.ClusterSelect)
 	}
 	if o.Timeout != 0 {
 		v.Set("timeout", strconv.Itoa(o.Timeout))
